@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tailwind CSS Basics Assignment</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 text-gray-800 leading-relaxed">
+
+  <!-- NAVBAR -->
+  <nav class="bg-white shadow-md">
+    <div class="max-w-7xl mx-auto p-4 flex flex-col md:flex-row md:justify-between md:items-center gap-4">
+      <h1 class="text-xl font-bold">TailwindApp</h1>
+      <div class="flex flex-col md:flex-row gap-4">
+        <a href="#" class="hover:text-blue-600 transition">Home</a>
+        <a href="#" class="hover:text-blue-600 transition">Features</a>
+        <a href="#" class="hover:text-blue-600 transition">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="max-w-7xl mx-auto p-8 flex flex-col md:flex-row items-center gap-8">
+    <div class="flex-1">
+      <h2 class="text-xl md:text-3xl lg:text-5xl font-bold
+                 bg-gradient-to-r from-blue-500 to-purple-500
+                 bg-clip-text text-transparent">
+        Learn Tailwind CSS
+      </h2>
+
+      <p class="mt-4 text-gray-600">
+        Build fast, responsive, and modern user interfaces using Tailwind CSS.
+      </p>
+
+      <button
+        class="mt-6 px-6 py-2 rounded bg-gray-200
+               hover:bg-gray-300 active:bg-gray-400
+               focus:outline-none focus:ring-2 focus:ring-gray-400
+               transition-all">
+        Get Started
+      </button>
+    </div>
+
+    <div class="w-72 overflow-hidden rounded-lg shadow-lg">
+      <img src="https://picsum.photos/400"
+           alt="Hero"
+           class="hover:scale-105 transition-transform duration-300 transform-gpu">
+    </div>
+  </section>
+
+  <!-- = LIST SECTION == -->
+  <section class="max-w-7xl mx-auto p-8">
+    <h3 class="text-2xl font-semibold mb-4">Why Tailwind CSS?</h3>
+    <ul class="list-disc list-inside space-y-2">
+      <li class="hover:text-blue-600 transition">Utility-first styling</li>
+      <li class="hover:text-blue-600 transition">Responsive by default</li>
+      <li class="hover:text-blue-600 transition">Faster development workflow</li>
+    </ul>
+  </section>
+
+  <!-- == FEATURES GRID == -->
+  <section class="max-w-7xl mx-auto p-8">
+    <h3 class="text-2xl font-semibold mb-6">Features</h3>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Card -->
+      <div class="bg-white p-4 rounded shadow hover:shadow-lg transition">
+        <img src="https://picsum.photos/300/200" class="rounded mb-3" alt="">
+        <h4 class="text-lg font-bold">Fast</h4>
+        <p class="text-gray-600">Rapid UI development using utilities.</p>
+        <button
+          class="mt-4 px-4 py-2 rounded bg-gray-200
+                 hover:bg-gray-300 active:bg-gray-400
+                 focus:outline-none focus:ring-2 focus:ring-gray-400
+                 transition-all">
+          Learn More
+        </button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow hover:shadow-lg transition">
+        <img src="https://picsum.photos/301/200" class="rounded mb-3" alt="">
+        <h4 class="text-lg font-bold">Responsive</h4>
+        <p class="text-gray-600">Mobile-first responsive design.</p>
+        <button
+          class="mt-4 px-4 py-2 rounded bg-gray-200
+                 hover:bg-gray-300 active:bg-gray-400
+                 focus:outline-none focus:ring-2 focus:ring-gray-400
+                 transition-all">
+          Learn More
+        </button>
+      </div>
+
+      <div class="bg-white p-4 rounded shadow hover:shadow-lg transition">
+        <img src="https://picsum.photos/302/200" class="rounded mb-3" alt="">
+        <h4 class="text-lg font-bold">Customizable</h4>
+        <p class="text-gray-600">Easily extendable design system.</p>
+        <button
+          class="mt-4 px-4 py-2 rounded bg-gray-200
+                 hover:bg-gray-300 active:bg-gray-400
+                 focus:outline-none focus:ring-2 focus:ring-gray-400
+                 transition-all">
+          Learn More
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- == TABLE SECTION == -->
+  <section class="max-w-7xl mx-auto p-8">
+    <h3 class="text-2xl font-semibold mb-4">Pricing Plans</h3>
+
+    <table class="w-full border border-gray-300 text-left">
+      <thead class="bg-gray-200">
+        <tr>
+          <th class="border p-3">Plan</th>
+          <th class="border p-3">Price</th>
+          <th class="border p-3">Features</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="even:bg-gray-50 hover:bg-gray-100">
+          <td class="border p-3">Free</td>
+          <td class="border p-3">$0</td>
+          <td class="border p-3">Basic utilities</td>
+        </tr>
+        <tr class="even:bg-gray-50 hover:bg-gray-100">
+          <td class="border p-3">Pro</td>
+          <td class="border p-3">$20</td>
+          <td class="border p-3">Advanced components</td>
+        </tr>
+        <tr class="even:bg-gray-50 hover:bg-gray-100">
+          <td class="border p-3">Business</td>
+          <td class="border p-3">$35</td>
+          <td class="border p-3">Team support</td>
+        </tr>
+        <tr class="even:bg-gray-50 hover:bg-gray-100">
+          <td class="border p-3">Enterprise</td>
+          <td class="border p-3">$50</td>
+          <td class="border p-3">Unlimited access</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- == CONTACT FORM == -->
+  <section class="max-w-7xl mx-auto p-8">
+    <h3 class="text-2xl font-semibold mb-4">Contact Us</h3>
+
+    <form class="bg-white p-6 rounded shadow max-w-md space-y-4">
+      <div>
+        <label class="block text-sm font-medium mb-1">Name</label>
+        <input type="text"
+               class="w-full p-2 border rounded
+                      focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1">Email</label>
+        <input type="email"
+               class="w-full p-2 border rounded
+                      focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1">Password</label>
+        <input type="password"
+               class="w-full p-2 border rounded
+                      focus:outline-none focus:ring-2 focus:ring-blue-500">
+      </div>
+
+      <button
+        class="w-full bg-blue-500 text-white p-2 rounded
+               hover:bg-blue-600 transition">
+        Submit
+      </button>
+    </form>
+  </section>
+
+</body>
+</html>
